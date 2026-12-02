@@ -1,5 +1,5 @@
 // Enlace de descarga: cámbialo por la URL del instalador (por ejemplo, un release de GitHub).
-const DOWNLOAD_URL = '';
+const DOWNLOAD_URL = 'https://github.com/Shermie80/rinkel/releases/latest';
 
 document.querySelectorAll('[data-download]').forEach((a) => {
   if (DOWNLOAD_URL) {
