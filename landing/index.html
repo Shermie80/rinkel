@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rinkel — Notas en Markdown para Windows</title>
+    <meta name="description" content="Rinkel es un bloc de notas de escritorio que guarda cada nota como un archivo Markdown en tu PC. Sin cuentas, sin nube, sin base de datos." />
+    <meta property="og:title" content="Rinkel — Notas en Markdown para Windows" />
+    <meta property="og:description" content="Escribe rápido, encuentra todo y guarda tus notas como archivos .md en tu disco." />
+    <meta property="og:image" content="assets/app-main.jpg" />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <!-- ============ Barra lateral ============ -->
+      <aside class="side">
+        <div class="side-inner">
+          <a href="#inicio" class="logo-tile" aria-label="Rinkel, ir al inicio">
+            <img src="assets/logo-128.png" alt="" width="26" height="26" />
+          </a>
+          <h2 class="side-name">Rinkel <span>para Windows</span></h2>
+          <p class="side-desc">Un bloc de notas de escritorio que guarda cada nota como un archivo Markdown en tu PC.</p>
+
+          <nav class="side-nav" aria-label="Secciones">
+            <a href="#escribir" class="nav-link" data-section="escribir">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" /></svg>
+              Escribir <span class="nav-count">3</span>
+            </a>
+            <div class="nav-sub" data-parent="escribir">
+              <a href="#editor">Editor visual</a>
+              <a href="#enlaces">Enlaces entre notas</a>
+              <a href="#formato">Tareas y formato</a>
+            </div>
+            <a href="#encontrar" class="nav-link" data-section="encontrar">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+              Encontrar <span class="nav-count">3</span>
+            </a>
+            <div class="nav-sub" data-parent="encontrar">
+              <a href="#buscador">Buscador</a>
+              <a href="#paleta">Paleta de comandos</a>
+              <a href="#organizar">Carpetas y etiquetas</a>
+            </div>
+            <a href="#seguridad" class="nav-link" data-section="seguridad">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8" /><path d="M3 3v5h5M12 7v5l3 2" /></svg>
+              No perder nada <span class="nav-count">3</span>
+            </a>
+            <a href="#archivos" class="nav-link" data-section="archivos">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6l2 2h8v14H4Z" /></svg>
+              Tus archivos <span class="nav-count">2</span>
+            </a>
+            <a href="#atajos" class="nav-link" data-section="atajos">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2" /><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10" /></svg>
+              Atajos <span class="nav-count">8</span>
+            </a>
+          </nav>
+
+          <div class="side-foot">
+            <span>Gratis · 100 % local</span>
+            <span class="mono">v1.0.0</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- ============ Contenido ============ -->
+      <main class="main" id="inicio">
+        <header class="topbar">
+          <div class="platforms"><span class="dot"></span>Windows 10 y 11 <span class="sep">/</span> <span class="muted">Markdown</span></div>
+          <div class="top-actions">
+            <a class="pill" href="#novedades"><span class="mono">v1.0.0</span> <span class="pill-dim">·</span> Novedades</a>
+          </div>
+        </header>
+
+        <section class="hero">
+          <p class="eyebrow">Notas en Markdown, en tu PC</p>
+          <h1>
+            Escribe lo que piensas.<br />
+            <span class="h1-dim">Guárdalo donde quieras.</span>
+          </h1>
+          <p class="lead">
+            Rinkel es un bloc de notas rápido y oscuro para Windows. Cada nota es un archivo <code>.md</code> en una carpeta tuya: sin cuentas, sin nube
+            obligatoria y sin base de datos.
+          </p>
+          <div class="cta-row">
+            <a class="btn-download" href="#" data-download>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14" /></svg>
+              Descargar para Windows
+            </a>
+            <span class="cta-hint mono">luego elige tu <span class="code-chip">carpeta de notas</span> y escribe</span>
+          </div>
+          <p class="cta-sub mono">Instalador .exe · 64 bits · <a href="#archivos">¿Dónde quedan mis notas?</a></p>
+
+          <figure class="window">
+            <div class="window-controls" aria-hidden="true">
+              <span>&#x2014;</span><span>&#x25A2;</span><span>&#x2715;</span>
+            </div>
+            <img src="assets/app-main.jpg" alt="Ventana de Rinkel: barra lateral con buscador, carpetas, etiquetas y lista de notas; a la derecha una nota con tareas y enlaces" width="2558" height="1600" />
+          </figure>
+        </section>
+
+        <!-- Escribir -->
+        <section class="block" id="escribir">
+          <div class="block-head">
+            <p class="eyebrow">01 · Escribir</p>
+            <h2>Markdown que se ve como texto, no como código.</h2>
+            <p class="block-lead">Escribe <code>#</code>, <code>-</code> o <code>[ ]</code> y se convierte al instante en título, lista o tarea. El archivo sigue siendo Markdown puro.</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature" id="editor">
+              <h3>Editor visual</h3>
+              <p>Títulos, negritas, citas, código y enlaces con formato en vivo. Selecciona texto y aparece un menú flotante para darle formato.</p>
+            </article>
+            <article class="feature" id="enlaces">
+              <h3>Enlaces entre notas</h3>
+              <p>Escribe <code>[[</code> y elige una nota. Con <kbd>Ctrl</kbd> + clic la abres, y cada nota muestra qué notas la enlazan.</p>
+            </article>
+            <article class="feature" id="formato">
+              <h3>Tareas y formato</h3>
+              <p>Listas de tareas con casillas, tablas y bloques de código. Cuenta palabras y tiempo de lectura mientras escribes.</p>
+            </article>
+          </div>
+          <figure class="shot">
+            <img src="assets/app-links.jpg" alt="Autocompletado de enlaces: al escribir [[Re aparece una lista de notas para enlazar" width="2558" height="1600" loading="lazy" />
+            <figcaption>Al escribir <code>[[</code> aparece la lista de notas. Si no existe, la crea.</figcaption>
+          </figure>
+        </section>
+
+        <!-- Encontrar -->
+        <section class="block" id="encontrar">
+          <div class="block-head">
+            <p class="eyebrow">02 · Encontrar</p>
+            <h2>Todo está a un atajo de distancia.</h2>
+            <p class="block-lead">El buscador revisa títulos, etiquetas y contenido mientras escribes. Si te equivocas al tipear, igual encuentra la nota.</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature" id="buscador">
+              <h3>Buscador sin acentos</h3>
+              <p>«reunion» encuentra «Reunión». Escribe <code>#etiqueta</code> para filtrar y verás las coincidencias resaltadas en la lista.</p>
+            </article>
+            <article class="feature" id="paleta">
+              <h3>Paleta de comandos</h3>
+              <p><kbd>Ctrl</kbd> <kbd>K</kbd> abre notas y ejecuta cualquier acción: crear, fijar, exportar o ir a la papelera, sin tocar el mouse.</p>
+            </article>
+            <article class="feature" id="organizar">
+              <h3>Carpetas y etiquetas</h3>
+              <p>Carpetas anidadas, etiquetas con contador y notas fijadas arriba. Ordena por fecha de modificación, de creación o por título.</p>
+            </article>
+          </div>
+          <figure class="shot">
+            <img src="assets/app-palette.jpg" alt="Paleta de comandos abierta buscando notas y comandos" width="2558" height="1600" loading="lazy" />
+            <figcaption>La paleta mezcla notas y comandos. Escribe <code>&gt;</code> para ver solo comandos.</figcaption>
+          </figure>
+        </section>
+
+        <!-- Seguridad -->
+        <section class="block" id="seguridad">
+          <div class="block-head">
+            <p class="eyebrow">03 · No perder nada</p>
+            <h2>Guarda solo. Recuerda versiones. Perdona errores.</h2>
+          </div>
+          <div class="feature-grid">
+            <article class="feature">
+              <h3>Guardado automático</h3>
+              <p>Cada cambio se guarda en menos de un segundo. Si cierras la ventana, Rinkel termina de guardar antes de salir.</p>
+            </article>
+            <article class="feature">
+              <h3>Historial de versiones</h3>
+              <p>Guarda una versión cada 5 minutos de edición y cada vez que pulsas <kbd>Ctrl</kbd> <kbd>S</kbd>. Restaurar una versión no borra la actual.</p>
+            </article>
+            <article class="feature">
+              <h3>Papelera con deshacer</h3>
+              <p>Lo que borras va a la papelera y se puede recuperar al instante. Se vacía sola a los 30 días.</p>
+            </article>
+          </div>
+          <figure class="shot">
+            <img src="assets/app-history.jpg" alt="Ventana de historial con versiones anteriores de una nota y botón para restaurar" width="2558" height="1600" loading="lazy" />
+            <figcaption>El historial muestra cada versión con su fecha y número de palabras.</figcaption>
+          </figure>
+        </section>
+
+        <!-- Archivos -->
+        <section class="block" id="archivos">
+          <div class="block-head">
+            <p class="eyebrow">04 · Tus archivos</p>
+            <h2>Sin base de datos. Solo una carpeta.</h2>
+            <p class="block-lead">Tus notas no quedan atrapadas en la app: puedes abrirlas con cualquier editor, respaldarlas copiando la carpeta o sincronizarlas con Drive, Dropbox u OneDrive.</p>
+          </div>
+          <div class="files">
+            <pre class="tree"><code><span class="t-dir">Documentos\Notas\</span>
+├─ Roadmap del lanzamiento.md
+├─ <span class="t-dir">Trabajo\</span>
+│  └─ Reunión con diseño.md
+├─ <span class="t-dir">Personal\</span>
+│  ├─ Lista de lectura.md
+│  └─ <span class="t-dir">Cocina\</span>
+│     └─ Receta de pan de masa madre.md
+├─ <span class="t-dim">.historial\    versiones anteriores</span>
+└─ <span class="t-dim">.papelera\     notas eliminadas</span></code></pre>
+            <pre class="tree file"><code><span class="t-dim">---
+id: "2898f95c-…"
+title: "Roadmap del lanzamiento"
+tags: ["producto","ideas"]
+pinned: true
+---</span>
+<span class="t-h">## Esta semana</span>
+
+- [x] Cerrar el diseño de la landing
+- [ ] Escribir las notas de la versión
+
+Repasar lo hablado en <span class="t-link">[[Reunión con diseño]]</span>.</code></pre>
+          </div>
+          <div class="feature-grid two">
+            <article class="feature">
+              <h3>Un archivo por nota</h3>
+              <p>El nombre del archivo sigue al título de la nota y las subcarpetas son tus carpetas. Los metadatos van en un pequeño bloque al inicio del archivo.</p>
+            </article>
+            <article class="feature">
+              <h3>Edítalas desde fuera</h3>
+              <p>¿Cambiaste una nota en otro editor? Rinkel vuelve a leer la carpeta cuando regresas a la ventana. Exporta a Markdown, texto, PDF o HTML.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Atajos -->
+        <section class="block" id="atajos">
+          <div class="block-head">
+            <p class="eyebrow">05 · Atajos</p>
+            <h2>Hecho para el teclado.</h2>
+          </div>
+          <div class="shortcuts">
+            <div><span><kbd>Ctrl</kbd> <kbd>K</kbd></span> Paleta de comandos</div>
+            <div><span><kbd>Ctrl</kbd> <kbd>N</kbd></span> Nueva nota</div>
+            <div><span><kbd>Ctrl</kbd> <kbd>F</kbd></span> Buscar</div>
+            <div><span><kbd>Ctrl</kbd> <kbd>S</kbd></span> Guardar versión</div>
+            <div><span><kbd>Ctrl</kbd> <kbd>H</kbd></span> Historial</div>
+            <div><span><kbd>Ctrl</kbd> <kbd>⇧</kbd> <kbd>D</kbd></span> Fijar nota</div>
+            <div><span><kbd>Alt</kbd> <kbd>↑</kbd> <kbd>↓</kbd></span> Cambiar de nota</div>
+            <div><span><kbd>[[</kbd></span> Enlazar una nota</div>
+          </div>
+        </section>
+
+        <!-- Cierre -->
+        <section class="closing" id="novedades">
+          <img src="assets/logo-128.png" alt="" width="40" height="40" class="closing-logo" />
+          <h2>Rinkel 1.0 ya está disponible.</h2>
+          <p>La primera versión trae todo lo que ves en esta página. Es gratis y funciona sin conexión.</p>
+          <a class="btn-download" href="#" data-download>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14" /></svg>
+            Descargar para Windows
+          </a>
+        </section>
+
+        <footer class="foot">
+          <span>© 2026 Rinkel</span>
+          <span class="mono muted">Tus notas, en tu disco.</span>
+        </footer>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

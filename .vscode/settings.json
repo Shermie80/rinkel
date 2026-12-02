@@ -1,0 +1,11 @@
+{
+  // VS Code bloquea los .asar que ve en el workspace y rompe electron-builder (EBUSY).
+  "files.watcherExclude": {
+    "**/release/**": true,
+    "**/dist/**": true
+  },
+  "search.exclude": {
+    "**/release": true,
+    "**/dist": true
+  }
+}
